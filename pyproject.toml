@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentic-bi-system"
+version = "1.0.0"
+description = "Autonomous Business Intelligence using Agentic AI"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+keywords = ["business-intelligence", "agentic-ai", "analytics"]
+
+[project.urls]
+Homepage = "https://github.com/yourusername/agentic-bi-system"
+
+[tool.setuptools.packages.find]
+include = ["app*", "config*", "pipelines*", "monitoring*", "orchestration*", "scripts*"]

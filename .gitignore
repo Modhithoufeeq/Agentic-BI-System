@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Environment
+.env
+*.env.local
+*.env.production
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+logs/
+*.log
+
+# Database
+*.db
+*.sqlite
+
+# Vector Indexes
+vector_index/
+
+# Reports
+reports/
+exports/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Deployment
+deployment/docker/*.yml
+deployment/k8s/*.yaml
+
+# Monitoring
+monitoring/data/
